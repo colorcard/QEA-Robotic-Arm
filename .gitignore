@@ -1,0 +1,55 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keil / embedded build output
+Objects/
+Listings/
+*.o
+*.d
+*.lst
+*.map
+*.dep
+*.lnp
+*.axf
+*.hex
+*.bin
+*.elf
+*.crf
+*.htm
+*.bak
+*.uvguix.*
+*.uvgui.*
+
+# STM32CubeIDE / generated local metadata
+.settings/
+.metadata/
+Debug/
+Release/
+
+# LaTeX build output
+report/build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Temporary files
+tmp/
+*.tmp
+*.swp
+*.swo
